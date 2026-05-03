@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Velha - React CDN</title>
+    <!-- 1. O arquivo de estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Onde o React vai "morar" -->
+    <div id="root"></div>
+
+    <!-- 2. Carregando o React e o React DOM (Bibliotecas principais) -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+    <!-- 3. Carregando o Babel (Para o navegador entender JSX) -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- 4. Seu arquivo de lógica (IMPORTANTE: type="text/babel") -->
+    <script type="text/babel" src="script.jsx"></script>
+
+</body>
+</html>
